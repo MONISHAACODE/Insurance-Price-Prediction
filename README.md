@@ -1,66 +1,12 @@
-# Insurance Price Prediction
+# Insurance Price Prediction using KNN Regression
 
-A Machine Learning Regression project to predict medical insurance charges using different supervised learning algorithms.
+## Project Overview
 
-## About the Project
+This project predicts individual medical insurance charges using the **K-Nearest Neighbors (KNN) Regression** algorithm.
 
-This project aims to predict individual medical insurance charges based on personal and lifestyle-related features using Machine Learning techniques.
+The model uses personal information such as age, sex, BMI, number of children, smoking status, and residential region to predict insurance costs.
 
-Four regression algorithms are implemented and compared to understand their prediction performance.
-
-## Dataset
-
-- Dataset: Medical Insurance Cost Dataset
-- Target Variable: `charges`
-
-### Features
-
-- Age
-- Sex
-- BMI
-- Children
-- Smoker
-- Region
-
-## Machine Learning Algorithms
-
-### 1. Linear Regression
-A supervised learning algorithm that predicts continuous values by finding the best-fit linear relationship between input features and the target variable.
-
-### 2. Random Forest Regressor
-An ensemble learning algorithm that combines multiple Decision Trees to improve prediction performance.
-
-### 3. Decision Tree Regressor
-A supervised learning algorithm that makes predictions using a tree-like structure of decision rules.
-
-### 4. K-Nearest Neighbors (KNN) Regressor
-An instance-based learning algorithm that predicts values based on the nearest data points.
-
-## Learning Approaches
-
-- Linear Regression – Model-Based Learning
-- Random Forest – Ensemble Learning
-- Decision Tree – Model-Based Learning
-- KNN – Instance-Based Learning (Lazy Learning)
-
-## Workflow
-
-1. Data Collection
-2. Data Loading
-3. Data Cleaning
-4. Exploratory Data Analysis (EDA)
-5. Data Visualization
-6. Feature Encoding
-7. Train-Test Split
-8. Feature Scaling
-9. Model Training
-10. Model Evaluation
-11. Algorithm Comparison
-
-## Evaluation Metrics
-
-- R² Score
-- Mean Absolute Error (MAE)
+An interactive web application is developed using **Gradio**, allowing users to enter their details and get predicted insurance charges.
 
 ## Technologies Used
 
@@ -70,14 +16,99 @@ An instance-based learning algorithm that predicts values based on the nearest d
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
+- KNN Regression
+- Gradio
+- Pickle
 
-## Project Objective
+## Dataset Information
 
-To implement and compare four regression algorithms and identify their performance in predicting medical insurance charges.
+**Dataset:** Medical Cost Personal Dataset
 
-## Author
+**Target Variable:** `charges`
 
-**Monisha R**
+**Input Features:**
+- Age
+- Sex
+- BMI
+- Children
+- Smoker
+- Region
 
-GitHub: [MONISHAACODE](https://github.com/MONISHAACODE)
+## Machine Learning Workflow
+
+1. Data Collection
+2. Data Understanding
+3. Data Cleaning
+4. Exploratory Data Analysis (EDA)
+5. Data Visualization
+6. Label Encoding
+7. Train-Test Split
+8. MinMax Scaling
+9. KNN Regression Model Training
+10. Model Evaluation
+11. Model Saving using Pickle
+12. Gradio UI Development
+
+## Algorithm Used
+
+### K-Nearest Neighbors (KNN) Regression
+
+KNN Regression predicts insurance charges by identifying the nearest data points based on their feature similarity.
+
+The model uses the selected number of neighbors to estimate the predicted insurance cost.
+
+## Gradio User Interface
+
+A Gradio interface is developed to make the trained KNN model easy to use.
+
+**User Inputs:**
+- Age
+- Sex
+- BMI
+- Children
+- Smoker
+- Region
+
+**Output:** Predicted Medical Insurance Charges.
+
+### Live Demo
+
+[Open Insurance Price Prediction App](https://c18f8071e90a033985.gradio.live)
+
+*Note: The public Gradio link is temporary and works only while the session is active.*
+
+## Model Deployment
+
+The trained KNN model and scaler are saved using Pickle files:
+
+- `insurance_model.pkl`
+- `scaler.pkl`
+
+These files are loaded into the Gradio application to generate predictions.
+
+## Project Structure
+
+```text
+Insurance-Price-Prediction/
+│
+├── insurance.ipynb
+├── insurance_model.pkl
+├── scaler.pkl
+└── README.md
+```
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install pandas, numpy ,matplotlib, seaborn ,scikit-learn, gradio
+```
+
+## Conclusion
+
+This project demonstrates the application of KNN Regression for predicting medical insurance charges and Gradio for building an interactive Machine Learning web application.
+
+---
+
+**Developed by Monisha R**
